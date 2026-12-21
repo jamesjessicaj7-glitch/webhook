@@ -7,7 +7,7 @@ def multiply(a,b):
   return a*b
 class TestCalculator(unittest .TestCase):
 def test_add(self):
-    self.assertEqual(add(30,30),60)
+    self.assertEqual(add(40,30),70)
 def test_subtract(self):
     self.assertEqual(subtract(20,10),10)
 def test_multiply(self):
@@ -15,7 +15,7 @@ def test_multiply(self):
 
 if__name__=="__main__":
 print("Student Calculator Application")
-print("Addition:",add(30,30))
+print("Addition:",add(40,30))
 print("subtraction:", multiply(5,4))
 print("\nExecuting Automated Tests...\n")
 unittest.main(argv=['first-arg-is-ignored'],exit=False)
